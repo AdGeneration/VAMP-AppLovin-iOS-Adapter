@@ -21,7 +21,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git",
-            exact: "13.7.0"
+            exact: "13.7.1"
         ),
     ],
     targets: [
@@ -37,7 +37,7 @@ let package = Package(
             path: "VAMPAppLovinAdapterTarget"
         ),
         .binaryTarget(name: "VAMPAppLovinAdapter",
-                      url: "https://github.com/AdGeneration/VAMP-AppLovin-iOS-Adapter/releases/download/13.7.0/VAMPAppLovinAdapter-v13.7.0.zip",
-                      checksum: "14897e6e09286f18ad957c64c1b81493680932736e55e32fa51de347001ba853")
+                      url: "https://github.com/AdGeneration/VAMP-AppLovin-iOS-Adapter/releases/download/13.7.100/VAMPAppLovinAdapter-v13.7.100.zip",
+                      checksum: "64b6fba8597ca922a2d6acc9bc581aa158e31dee12aa64aac0ab28b9ec0e5382")
     ]
 )
